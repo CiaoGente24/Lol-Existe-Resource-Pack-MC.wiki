@@ -5,3 +5,6 @@ Ecco qua riportati tutti gli annunci degli aggiornamenti della resource pack (da
 
 ## VERSIONE 1.2
 > Doppiaggio dei villagers da parte di Fabio Poggiali Berlinghieri, in arte Lolloso.
+
+## VERSIONE 1.3
+> Sostituzione disco musicale "cat" con "Ah... attia - Rock Version" di A Adada, prodotta da Fabio Poggiali Berlinghieri, in arte Lolloso.
