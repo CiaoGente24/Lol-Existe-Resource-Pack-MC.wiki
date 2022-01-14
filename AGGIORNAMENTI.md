@@ -1,0 +1,7 @@
+Ecco qua riportati tutti gli annunci degli aggiornamenti della resource pack (dalla nuova 1.0 in poi).
+
+VERSIONE 1.1:
+-Sostituzione disco musicale “13” con “Paolini’s Theme” di Fabio Poggiali Berlinghieri, in arte Lolloso.
+
+VERSIONE 1.2:
+-Doppiaggio dei villagers da parte di Fabio Poggiali Berlinghieri, in arte Lolloso.
