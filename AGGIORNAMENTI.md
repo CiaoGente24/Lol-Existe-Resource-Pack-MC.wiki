@@ -15,16 +15,16 @@ Ecco qua riportati tutti gli annunci degli aggiornamenti della resource pack (da
 ## VERSIONE 1.5
 > Full records update: Tutti i dischi musicali del gioco sono stati sostituiti dalle seguenti tracce:
 >- CanCar - TELEVITAAAA!
-- Capalezza - Buon Capoora
-- Caparezza - Chinatown
-- idola Theatri - La caduta di 1000
-- lilfari - Backflip
-- lilfari ft Capalezza - Film Mentali
-- Lolloso - Mere's Theme
-- Lolloso - Paolini's Theme
-- Lolloso - Pigzeb
-- Lolloso - Sbatti's Theme
-- Lolloso ft A Adada - Ah... Attìa
-- M&S - Le passeggiate
-- Musica Per Bambini - Mappamondista
-- Improvvisazione Jazz (disco rotto)
+>- Capalezza - Buon Capoora
+>- Caparezza - Chinatown
+>- idola Theatri - La caduta di 1000
+>- lilfari - Backflip
+>- lilfari ft Capalezza - Film Mentali
+>- Lolloso - Mere's Theme
+>- Lolloso - Paolini's Theme
+>- Lolloso - Pigzeb
+>- Lolloso - Sbatti's Theme
+>- Lolloso ft A Adada - Ah... Attìa
+>- M&S - Le passeggiate
+>- Musica Per Bambini - Mappamondista
+>- Improvvisazione Jazz (disco rotto)
