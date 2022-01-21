@@ -28,3 +28,12 @@ Ecco qua riportati tutti gli annunci degli aggiornamenti della resource pack (da
 >- M&S - Le passeggiate
 >- Musica Per Bambini - Mappamondista
 >- Improvvisazione Jazz (disco rotto)
+
+## VERSIONE 1.6
+> Correzione di bug:
+>- Canali audio delle tracce di doppiaggio cambiate da stereo a mono, per garantire la direzionalità dell'audio proveniente dalle entità.
+> I testi splash della title screen sono stati sostuiti.
+> Doppiaggio del Predone (by Bonansens, Merendonimatteo)
+> Doppiaggio della Strega (by Merendonimatteo)
+> Doppiaggio della Tartaruga **Tartarugola** (by Musica Per Bambini ft. Caparezza, audio presi dalla canzone "Tartarugola)
+> Texture Enderman sostituita
