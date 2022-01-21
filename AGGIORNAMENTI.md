@@ -36,5 +36,5 @@ Ecco qua riportati tutti gli annunci degli aggiornamenti della resource pack (da
 > I testi splash della title screen sono stati sostuiti.
 > Doppiaggio del Predone (by Bonansens, Merendonimatteo)
 > Doppiaggio della Strega (by Merendonimatteo)
-> Doppiaggio della Tartaruga **Tartarugola** (by Musica Per Bambini ft. Caparezza, audio presi dalla canzone "Tartarugola)
+> Doppiaggio della Tartaruga **Tartarugola** (by Musica Per Bambini ft. Caparezza, audio presi dalla canzone "Tartarugola")
 > Texture Enderman sostituita
