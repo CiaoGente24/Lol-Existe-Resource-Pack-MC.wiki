@@ -32,6 +32,7 @@ Ecco qua riportati tutti gli annunci degli aggiornamenti della resource pack (da
 ## VERSIONE 1.6
 > Correzione di bug:
 >- Canali audio delle tracce di doppiaggio cambiate da stereo a mono, per garantire la direzionalità dell'audio proveniente dalle entità.
+
 > I testi splash della title screen sono stati sostuiti.
 > Doppiaggio del Predone (by Bonansens, Merendonimatteo)
 > Doppiaggio della Strega (by Merendonimatteo)
