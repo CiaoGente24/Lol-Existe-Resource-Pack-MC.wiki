@@ -1,0 +1,1 @@
+Language update: alcuni termini della lingua italiana sono stati tradotti in Lol Existese.
